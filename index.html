@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speak Brazilian Portuguese in 30 Days | Learn Real Portuguese Fast</title>
+<meta name="description" content="A practical online course for tourists, expats, and digital nomads. Learn real Brazilian Portuguese through everyday conversations — speak with confidence in 30 days, even from zero.">
+<meta name="keywords" content="learn Brazilian Portuguese, Portuguese course, speak Portuguese, Brazil travel language, expat Portuguese lessons">
+<meta property="og:title" content="Speak Brazilian Portuguese in 30 Days">
+<meta property="og:description" content="Learn real Brazilian Portuguese through everyday conversations. Perfect for tourists, expats and digital nomads.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Fraunces:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  :root{
+    --bg:#0F0F0F;
+    --bg-soft:#161616;
+    --green:#16C45B;
+    --green-soft:#1BE070;
+    --blue:#2F80ED;
+    --yellow:#FFD54A;
+    --ink:#F5F5F3;
+    --muted:#9A9A97;
+    --glass:rgba(255,255,255,0.045);
+    --glass-border:rgba(255,255,255,0.09);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .font-display{font-family:'Sora',sans-serif;}
+  .font-pt{font-family:'Fraunces',serif;font-style:italic;}
+
+  ::selection{background:var(--green);color:#031b0d;}
+
+  .glass{
+    background:var(--glass);
+    border:1px solid var(--glass-border);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+  }
+
+  .btn-cta{
+    background:linear-gradient(180deg, var(--green-soft), var(--green));
+    box-shadow:0 8px 30px -6px rgba(22,196,91,0.55), inset 0 1px 0 rgba(255,255,255,0.25);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .btn-cta:hover{transform:translateY(-2px) scale(1.015); box-shadow:0 14px 40px -6px rgba(22,196,91,0.7), inset 0 1px 0 rgba(255,255,255,0.3);}
+  .btn-cta:active{transform:translateY(0) scale(0.99);}
+
+  .grain{
+    position:absolute; inset:0; pointer-events:none; opacity:0.035; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .reveal{opacity:0; transform:translateY(28px); transition:opacity .8s ease, transform .8s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  .flip-badge{perspective:600px; cursor:pointer;}
+  .flip-inner{transition:transform .5s cubic-bezier(.4,.2,.2,1); transform-style:preserve-3d; position:relative;}
+  .flip-badge.flipped .flip-inner{transform:rotateX(180deg);}
+  .flip-front,.flip-back{backface-visibility:hidden; -webkit-backface-visibility:hidden;}
+  .flip-back{position:absolute; inset:0; transform:rotateX(180deg); display:flex; align-items:center; justify-content:center;}
+
+  .glow-yellow{box-shadow:0 0 0 1px rgba(255,213,74,0.25), 0 20px 60px -20px rgba(255,213,74,0.25);}
+
+  .float-slow{animation:floaty 7s ease-in-out infinite;}
+  .float-slower{animation:floaty 9s ease-in-out infinite; animation-delay:1.2s;}
+  @keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-14px);}}
+
+  .accordion-content{max-height:0; overflow:hidden; transition:max-height .4s ease;}
+
+  .card-hover{transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;}
+  .card-hover:hover{transform:translateY(-6px); border-color:rgba(255,255,255,0.18);}
+
+  .divider-dot{width:5px;height:5px;border-radius:50%;background:var(--yellow);}
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal, .float-slow, .float-slower, .btn-cta, .flip-inner{transition:none !important; animation:none !important;}
+    .reveal{opacity:1; transform:none;}
+  }
+
+  .sold-out-card{filter:grayscale(0.6);}
+
+  a:focus-visible, button:focus-visible{outline:2px solid var(--yellow); outline-offset:3px;}
+</style>
+</head>
+
+<body class="antialiased">
+
+<!-- NAV -->
+<header class="fixed top-0 inset-x-0 z-50">
+  <div class="glass mx-3 mt-3 rounded-2xl md:mx-6 md:mt-4">
+    <div class="max-w-7xl mx-auto px-5 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-display font-bold text-lg tracking-tight">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-[#16C45B] to-[#2F80ED] flex items-center justify-center text-sm">🇧🇷</span>
+        Fala<span class="text-[color:var(--green)]">30</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-[color:var(--muted)]">
+        <a href="#problems" class="hover:text-white transition">Why It Works</a>
+        <a href="#curriculum" class="hover:text-white transition">Curriculum</a>
+        <a href="#pricing" class="hover:text-white transition">Pricing</a>
+        <a href="#faq" class="hover:text-white transition">FAQ</a>
+      </nav>
+      <a href="#pricing" class="btn-cta hidden sm:inline-flex text-[#04220F] font-semibold text-sm px-5 py-2.5 rounded-full">Start Speaking Today</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative pt-40 pb-24 md:pt-48 md:pb-32 px-5 overflow-hidden">
+  <div class="grain"></div>
+  <!-- Rio skyline illustration -->
+  <div class="absolute inset-0 flex items-end justify-center opacity-[0.55] pointer-events-none select-none">
+    <svg viewBox="0 0 1600 500" class="w-full max-w-6xl blur-[2px]" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#2F80ED" stop-opacity="0.18"/>
+          <stop offset="100%" stop-color="#0F0F0F" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FFD54A" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="#FFD54A" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect x="0" y="0" width="1600" height="500" fill="url(#skyGrad)"/>
+      <circle cx="1250" cy="120" r="140" fill="url(#sunGrad)"/>
+      <!-- mountain -->
+      <path d="M600 500 L780 210 L860 300 L940 190 L1080 500 Z" fill="#1a1a1a" opacity="0.9"/>
+      <path d="M780 210 L800 235 L760 235 Z" fill="#161616"/>
+      <!-- Christ the Redeemer silhouette (stylized) -->
+      <g transform="translate(760,150)" fill="#111" opacity="0.92">
+        <rect x="-3" y="0" width="6" height="55" rx="3"/>
+        <rect x="-58" y="20" width="116" height="7" rx="3.5"/>
+        <circle cx="0" cy="-8" r="9"/>
+      </g>
+      <!-- city silhouette -->
+      <path d="M0 500 L0 420 L60 420 L60 440 L120 440 L120 400 L180 400 L180 430 L260 430 L260 410 L330 410 L330 450 L420 450 L420 420 L500 420 L500 460 L600 460 L600 500 Z" fill="#171717"/>
+      <path d="M1080 500 L1080 440 L1160 440 L1160 460 L1230 460 L1230 410 L1310 410 L1310 445 L1390 445 L1390 420 L1470 420 L1470 460 L1560 460 L1560 500 Z" fill="#171717"/>
+    </svg>
+  </div>
+
+  <div class="relative max-w-4xl mx-auto text-center">
+    <div class="reveal in inline-flex items-center gap-2 glass rounded-full px-4 py-1.5 text-xs font-medium text-[color:var(--yellow)] mb-6">
+      <i class="fa-solid fa-comments"></i> Real conversations. Real Brazilian Portuguese.
+    </div>
+
+    <h1 class="reveal in font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-tight">
+      Speak Brazilian Portuguese with confidence in
+      <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#16C45B] via-[#1BE070] to-[#2F80ED]">just 30 days</span>
+      — even starting from zero.
+    </h1>
+
+    <p class="reveal in mt-6 text-[color:var(--muted)] text-lg md:text-xl max-w-2xl mx-auto">
+      A practical online course built for tourists, expats, digital nomads, and foreigners traveling to — or planning to move to — Brazil. Learn real Brazilian Portuguese through everyday conversations.
+    </p>
+
+    <div class="reveal in mt-10 flex flex-col items-center gap-4">
+      <a href="#pricing" class="btn-cta text-[#04220F] font-bold text-base md:text-lg px-9 py-4 rounded-full">
+        Start Speaking Today <i class="fa-solid fa-arrow-right ml-1"></i>
+      </a>
+      <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-[color:var(--muted)] pt-2">
+        <span><i class="fa-solid fa-check text-[color:var(--green)] mr-1.5"></i>Lifetime access</span>
+        <span><i class="fa-solid fa-check text-[color:var(--green)] mr-1.5"></i>Perfect for beginners</span>
+        <span><i class="fa-solid fa-check text-[color:var(--green)] mr-1.5"></i>Learn at your own pace</span>
+        <span><i class="fa-solid fa-check text-[color:var(--green)] mr-1.5"></i>Instant access</span>
+      </div>
+    </div>
+
+    <!-- Flip phrase badges -->
+    <div class="mt-14 flex flex-wrap justify-center gap-3">
+      <div class="flip-badge float-slow" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner glass rounded-full px-5 py-2.5 text-sm">
+          <div class="flip-front font-pt text-[color:var(--yellow)]">"Tudo bem?"</div>
+          <div class="flip-back w-full h-full text-white">How's it going?</div>
+        </div>
+      </div>
+      <div class="flip-badge float-slower" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner glass rounded-full px-5 py-2.5 text-sm">
+          <div class="flip-front font-pt text-[color:var(--yellow)]">"Só um cafezinho"</div>
+          <div class="flip-back w-full h-full text-white">Just a little coffee</div>
+        </div>
+      </div>
+      <div class="flip-badge float-slow" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner glass rounded-full px-5 py-2.5 text-sm">
+          <div class="flip-front font-pt text-[color:var(--yellow)]">"Beleza!"</div>
+          <div class="flip-back w-full h-full text-white">Cool / All good!</div>
+        </div>
+      </div>
+    </div>
+    <p class="text-xs text-[color:var(--muted)] mt-3">Tap a phrase to see what it means →</p>
+  </div>
+</section>
+
+<!-- PROBLEMS -->
+<section id="problems" class="relative py-24 px-5">
+  <div class="max-w-6xl mx-auto">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <span class="text-xs uppercase tracking-widest text-[color:var(--blue)] font-semibold">The reality</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Why most foreigners struggle in Brazil</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center text-red-400 mb-4"><i class="fa-solid fa-xmark"></i></div>
+        <p class="text-sm text-[color:var(--muted)]">Can't order food with confidence</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center text-red-400 mb-4"><i class="fa-solid fa-xmark"></i></div>
+        <p class="text-sm text-[color:var(--muted)]">Can't ask for directions</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center text-red-400 mb-4"><i class="fa-solid fa-xmark"></i></div>
+        <p class="text-sm text-[color:var(--muted)]">Can't make Brazilian friends</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center text-red-400 mb-4"><i class="fa-solid fa-xmark"></i></div>
+        <p class="text-sm text-[color:var(--muted)]">Rely on Google Translate for everything</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center text-red-400 mb-4"><i class="fa-solid fa-xmark"></i></div>
+        <p class="text-sm text-[color:var(--muted)]">Miss out on real opportunities</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="relative py-24 px-5 bg-[color:var(--bg-soft)]">
+  <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal">
+      <span class="text-xs uppercase tracking-widest text-[color:var(--green)] font-semibold">The shift</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3 leading-tight">Imagine speaking naturally<span class="font-pt text-[color:var(--yellow)]">...</span></h2>
+      <p class="text-[color:var(--muted)] mt-4 text-lg">No more freezing up. No more translation apps. Just real conversations, one small win at a time.</p>
+    </div>
+    <div class="reveal grid sm:grid-cols-2 gap-4">
+      <div class="glass rounded-2xl p-5 flex items-start gap-3 card-hover">
+        <i class="fa-solid fa-check text-[color:var(--green)] mt-1"></i>
+        <span>Order food like a local</span>
+      </div>
+      <div class="glass rounded-2xl p-5 flex items-start gap-3 card-hover">
+        <i class="fa-solid fa-check text-[color:var(--green)] mt-1"></i>
+        <span>Chat with locals with ease</span>
+      </div>
+      <div class="glass rounded-2xl p-5 flex items-start gap-3 card-hover">
+        <i class="fa-solid fa-check text-[color:var(--green)] mt-1"></i>
+        <span>Travel with real confidence</span>
+      </div>
+      <div class="glass rounded-2xl p-5 flex items-start gap-3 card-hover">
+        <i class="fa-solid fa-check text-[color:var(--green)] mt-1"></i>
+        <span>Understand Brazilian culture</span>
+      </div>
+      <div class="glass rounded-2xl p-5 flex items-start gap-3 card-hover sm:col-span-2">
+        <i class="fa-solid fa-check text-[color:var(--green)] mt-1"></i>
+        <span>Speak a little Portuguese every single day</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURRICULUM / WHAT'S INCLUDED -->
+<section id="curriculum" class="relative py-24 px-5">
+  <div class="max-w-6xl mx-auto">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <span class="text-xs uppercase tracking-widest text-[color:var(--blue)] font-semibold">Inside the course</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Everything you need to speak from day one</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-list-ol text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">30 step-by-step lessons</h3><p class="text-sm text-[color:var(--muted)]">A clear daily path from zero to confident conversation.</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-microphone text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">Native speaker pronunciation</h3><p class="text-sm text-[color:var(--muted)]">Hear real Brazilian accents, not textbook Portuguese.</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-comments text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">Real-life conversations</h3><p class="text-sm text-[color:var(--muted)]">Practice the exact dialogues you'll actually have.</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-suitcase text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">Travel vocabulary</h3><p class="text-sm text-[color:var(--muted)]">Airports, restaurants, taxis, hotels — covered.</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-message text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">Everyday expressions</h3><p class="text-sm text-[color:var(--muted)]">The phrases Brazilians actually use, every day.</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-file-pdf text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">Downloadable PDF materials</h3><p class="text-sm text-[color:var(--muted)]">Review offline, anytime, anywhere.</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-headphones text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">Audio lessons</h3><p class="text-sm text-[color:var(--muted)]">Learn while walking, commuting, or relaxing.</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-arrows-rotate text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">Lifetime updates</h3><p class="text-sm text-[color:var(--muted)]">New content added, always included.</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-certificate text-[color:var(--blue)] text-xl mb-4"></i><h3 class="font-display font-semibold mb-1">Certificate of completion</h3><p class="text-sm text-[color:var(--muted)]">Show off your progress once you finish.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="relative py-24 px-5 bg-[color:var(--bg-soft)]">
+  <div class="max-w-6xl mx-auto">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <span class="text-xs uppercase tracking-widest text-[color:var(--yellow)] font-semibold">Free bonuses</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Included at no extra cost</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="reveal glass glow-yellow card-hover rounded-3xl p-8 text-center">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-[#FFD54A]/20 to-transparent flex items-center justify-center text-2xl mb-5"><i class="fa-solid fa-fire text-[color:var(--yellow)]"></i></div>
+        <span class="text-xs font-semibold text-[color:var(--yellow)] uppercase tracking-wide">Bonus #1</span>
+        <h3 class="font-display font-bold text-xl mt-2">Brazilian Slang Guide</h3>
+        <p class="text-sm text-[color:var(--muted)] mt-3">Sound like a local with the slang textbooks never teach.</p>
+      </div>
+      <div class="reveal glass glow-yellow card-hover rounded-3xl p-8 text-center">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-[#FFD54A]/20 to-transparent flex items-center justify-center text-2xl mb-5"><i class="fa-solid fa-book-open text-[color:var(--yellow)]"></i></div>
+        <span class="text-xs font-semibold text-[color:var(--yellow)] uppercase tracking-wide">Bonus #2</span>
+        <h3 class="font-display font-bold text-xl mt-2">500 Essential Words</h3>
+        <p class="text-sm text-[color:var(--muted)] mt-3">The core vocabulary that covers most daily conversations.</p>
+      </div>
+      <div class="reveal glass glow-yellow card-hover rounded-3xl p-8 text-center">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-[#FFD54A]/20 to-transparent flex items-center justify-center text-2xl mb-5"><i class="fa-solid fa-plane text-[color:var(--yellow)]"></i></div>
+        <span class="text-xs font-semibold text-[color:var(--yellow)] uppercase tracking-wide">Bonus #3</span>
+        <h3 class="font-display font-bold text-xl mt-2">Travel Portuguese Cheat Sheet</h3>
+        <p class="text-sm text-[color:var(--muted)] mt-3">A quick-glance reference for airports, taxis and hotels.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="relative py-24 px-5">
+  <div class="max-w-6xl mx-auto">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <span class="text-xs uppercase tracking-widest text-[color:var(--blue)] font-semibold">Real students</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Loved by learners worldwide</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="reveal glass card-hover rounded-2xl p-7">
+        <div class="text-[color:var(--yellow)] mb-4">★★★★★</div>
+        <p class="text-[color:var(--ink)]/90">"This course completely changed my experience in Brazil. I finally understood what people were saying to me."</p>
+        <p class="text-sm text-[color:var(--muted)] mt-5">Sarah M. — Toronto, Canada</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-7">
+        <div class="text-[color:var(--yellow)] mb-4">★★★★★</div>
+        <p class="text-[color:var(--ink)]/90">"I started speaking Portuguese in just a few weeks. The daily lessons made it easy to stay consistent."</p>
+        <p class="text-sm text-[color:var(--muted)] mt-5">Daniel R. — Berlin, Germany</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-7">
+        <div class="text-[color:var(--yellow)] mb-4">★★★★★</div>
+        <p class="text-[color:var(--ink)]/90">"Better than any language app I've tried. It actually prepares you for real conversations in Brazil."</p>
+        <p class="text-sm text-[color:var(--muted)] mt-5">Emily K. — Austin, USA</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="relative py-24 px-5 bg-[color:var(--bg-soft)]">
+  <div class="max-w-5xl mx-auto">
+    <div class="reveal text-center max-w-2xl mx-auto mb-14">
+      <span class="text-xs uppercase tracking-widest text-[color:var(--green)] font-semibold">Pricing</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Choose your plan</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+
+      <!-- Basic (sold out) -->
+      <div class="reveal sold-out-card glass rounded-3xl p-8 border border-white/10 relative">
+        <h3 class="font-display font-bold text-xl">Basic Plan</h3>
+        <div class="mt-4 flex items-baseline gap-2">
+          <span class="text-4xl font-display font-bold text-[color:var(--muted)] line-through">$10.99</span>
+        </div>
+        <span class="inline-block mt-4 text-xs font-bold uppercase tracking-wide bg-white/10 text-[color:var(--muted)] px-3 py-1 rounded-full">Sold Out</span>
+        <button disabled class="w-full mt-8 py-3.5 rounded-full bg-white/10 text-[color:var(--muted)] font-semibold cursor-not-allowed">Sold Out</button>
+        <p class="text-xs text-[color:var(--muted)] text-center mt-3">This promotional batch has ended.</p>
+      </div>
+
+      <!-- Premium -->
+      <div class="reveal relative glass rounded-3xl p-9 border-2 border-[color:var(--green)] shadow-[0_25px_80px_-20px_rgba(22,196,91,0.45)] md:scale-105">
+        <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[color:var(--green)] text-[#04220F] text-xs font-bold uppercase tracking-wide px-4 py-1.5 rounded-full whitespace-nowrap">Most Popular</span>
+        <h3 class="font-display font-bold text-2xl mt-2">Premium Plan</h3>
+        <div class="mt-4 flex items-baseline gap-2">
+          <span class="text-5xl font-display font-extrabold">$29.99</span>
+          <span class="text-sm text-[color:var(--muted)]">one-time</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm">
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[color:var(--green)]"></i>Lifetime access</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[color:var(--green)]"></i>All 30 lessons</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[color:var(--green)]"></i>All 3 bonuses included</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[color:var(--green)]"></i>Future updates, free forever</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[color:var(--green)]"></i>Certificate of completion</li>
+          <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[color:var(--green)]"></i>Priority support</li>
+        </ul>
+        <a href="#" class="btn-cta block text-center mt-8 py-4 rounded-full text-[#04220F] font-bold text-lg">GET INSTANT ACCESS</a>
+        <div class="flex items-center justify-center gap-2 mt-4 text-xs text-[color:var(--yellow)] font-semibold">
+          <i class="fa-solid fa-star"></i> Best Value
+        </div>
+      </div>
+    </div>
+
+    <!-- Guarantee -->
+    <div class="reveal glass rounded-2xl mt-12 p-6 max-w-xl mx-auto flex items-center gap-4 text-center md:text-left md:flex-row flex-col">
+      <div class="w-12 h-12 rounded-xl bg-[color:var(--green)]/15 flex items-center justify-center text-[color:var(--green)] text-xl shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+      <div>
+        <h4 class="font-display font-semibold">7-Day Money-Back Guarantee</h4>
+        <p class="text-sm text-[color:var(--muted)] mt-1">Not satisfied? Get a full refund within 7 days, no questions asked.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="relative py-24 px-5">
+  <div class="max-w-3xl mx-auto">
+    <div class="reveal text-center mb-14">
+      <span class="text-xs uppercase tracking-widest text-[color:var(--blue)] font-semibold">FAQ</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Frequently asked questions</h2>
+    </div>
+    <div class="space-y-3">
+      <div class="reveal glass rounded-2xl overflow-hidden faq-item">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 text-left font-medium">
+          Do I need any previous experience?
+          <i class="fa-solid fa-chevron-down text-[color:var(--muted)] transition-transform"></i>
+        </button>
+        <div class="accordion-content px-5">
+          <p class="text-sm text-[color:var(--muted)] pb-5">No experience needed. The course is built to take you from absolute zero to confident everyday conversation, step by step.</p>
+        </div>
+      </div>
+      <div class="reveal glass rounded-2xl overflow-hidden faq-item">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 text-left font-medium">
+          Can I study from my phone?
+          <i class="fa-solid fa-chevron-down text-[color:var(--muted)] transition-transform"></i>
+        </button>
+        <div class="accordion-content px-5">
+          <p class="text-sm text-[color:var(--muted)] pb-5">Yes. The course works perfectly on mobile, tablet, or desktop — learn anywhere, at your own pace.</p>
+        </div>
+      </div>
+      <div class="reveal glass rounded-2xl overflow-hidden faq-item">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 text-left font-medium">
+          Is it Brazilian Portuguese?
+          <i class="fa-solid fa-chevron-down text-[color:var(--muted)] transition-transform"></i>
+        </button>
+        <div class="accordion-content px-5">
+          <p class="text-sm text-[color:var(--muted)] pb-5">Yes — 100% Brazilian Portuguese, taught by native speakers, focused on how people actually talk in Brazil today.</p>
+        </div>
+      </div>
+      <div class="reveal glass rounded-2xl overflow-hidden faq-item">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 text-left font-medium">
+          How long do I have access?
+          <i class="fa-solid fa-chevron-down text-[color:var(--muted)] transition-transform"></i>
+        </button>
+        <div class="accordion-content px-5">
+          <p class="text-sm text-[color:var(--muted)] pb-5">Lifetime access. Once you're in, you keep the course — and every future update — for good.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="relative py-28 px-5 text-center overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[color:var(--green)]/5 to-transparent pointer-events-none"></div>
+  <div class="reveal relative max-w-2xl mx-auto">
+    <h2 class="font-display font-extrabold text-3xl md:text-5xl leading-tight">Brazil is waiting <span class="font-pt text-[color:var(--yellow)]">for you</span>.</h2>
+    <a href="#pricing" class="btn-cta inline-flex mt-9 text-[#04220F] font-bold text-base md:text-lg px-10 py-4 rounded-full">
+      START SPEAKING PORTUGUESE TODAY
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-white/10 px-5 py-12">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+    <div class="flex items-center gap-2 font-display font-bold">
+      <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-[#16C45B] to-[#2F80ED] flex items-center justify-center text-xs">🇧🇷</span>
+      Fala<span class="text-[color:var(--green)]">30</span>
+    </div>
+    <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-[color:var(--muted)]">
+      <a href="#" class="hover:text-white transition">Privacy Policy</a>
+      <a href="#" class="hover:text-white transition">Terms</a>
+      <a href="#" class="hover:text-white transition">Support</a>
+      <a href="mailto:support@fala30.com" class="hover:text-white transition">support@fala30.com</a>
+    </nav>
+    <div class="flex items-center gap-4 text-[color:var(--muted)]">
+      <a href="#" aria-label="Instagram" class="hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="YouTube" class="hover:text-white transition"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#" aria-label="TikTok" class="hover:text-white transition"><i class="fa-brands fa-tiktok"></i></a>
+    </div>
+  </div>
+  <p class="text-center text-xs text-[color:var(--muted)] mt-8">© 2026 Fala30. All rights reserved.</p>
+</footer>
+
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.12});
+  revealEls.forEach(el=>io.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const trigger = item.querySelector('.faq-trigger');
+    const content = item.querySelector('.accordion-content');
+    const icon = trigger.querySelector('i');
+    trigger.addEventListener('click', ()=>{
+      const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+      document.querySelectorAll('.accordion-content').forEach(c=>c.style.maxHeight = '0px');
+      document.querySelectorAll('.faq-trigger i').forEach(i=>i.style.transform='rotate(0deg)');
+      if(!isOpen){
+        content.style.maxHeight = content.scrollHeight + 'px';
+        icon.style.transform = 'rotate(180deg)';
+      }
+    });
+  });
+</script>
+</body>
+</html>
