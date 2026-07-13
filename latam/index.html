@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speak Brazilian Portuguese in 30 Days | Practical Online Course for Foreigners</title>
+<meta name="description" content="Learn real Brazilian Portuguese in 30 days. A practical course for tourists, expats and digital nomads traveling to or moving to Brazil. Lifetime access, native pronunciation, real conversations.">
+<meta name="keywords" content="learn brazilian portuguese, portuguese course, speak portuguese, brazil travel language, expat portuguese">
+<meta property="og:title" content="Speak Brazilian Portuguese in 30 Days">
+<meta property="og:description" content="A practical online course for foreigners traveling to or moving to Brazil. Learn real Brazilian Portuguese through everyday conversations.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#0F0F0F',
+          panel: '#161616',
+          card: '#1B1B1B',
+          green: { DEFAULT: '#16C45B', dim: '#0FA34A' },
+          blue: '#2F80ED',
+          yellow: '#FFD54A',
+        },
+        fontFamily: {
+          display: ['Sora', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+        boxShadow: {
+          glow: '0 0 40px rgba(22,196,91,0.25)',
+          soft: '0 10px 40px rgba(0,0,0,0.35)',
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background-color: #0F0F0F; }
+  .glass {
+    background: rgba(255,255,255,0.045);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.show { opacity: 1; transform: translateY(0); }
+  .grad-text { background: linear-gradient(90deg, #FFD54A, #16C45B 60%, #2F80ED); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .btn-cta { transition: transform .25s ease, box-shadow .25s ease, background .25s ease; }
+  .btn-cta:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 12px 30px rgba(22,196,91,0.35); }
+  .card-hover { transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; }
+  .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,0.45); }
+  .noise::before {
+    content: ""; position: absolute; inset: 0; opacity: 0.035; pointer-events:none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .hero-bg {
+    background-image: linear-gradient(180deg, rgba(15,15,15,0.55) 0%, rgba(15,15,15,0.85) 60%, #0F0F0F 100%), url('https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1800&q=80');
+    background-size: cover;
+    background-position: center 30%;
+  }
+  .typewriter-cursor { animation: blink 1s step-start infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .float-slow { animation: floaty 6s ease-in-out infinite; }
+  @keyframes floaty { 0%,100% { transform: translateY(0px);} 50% { transform: translateY(-12px);} }
+  ::selection { background: #16C45B; color: #0F0F0F; }
+  .marker-line { background: linear-gradient(90deg, #FFD54A, #16C45B); }
+</style>
+</head>
+<body class="font-body text-white antialiased overflow-x-hidden">
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-50 glass">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="w-8 h-8 rounded-lg bg-green flex items-center justify-center"><i class="fa-solid fa-comments text-ink text-sm"></i></span>
+      <span class="font-display font-bold tracking-tight">Fala Brasil<span class="text-green">.</span></span>
+    </div>
+    <a href="#pricing" class="btn-cta hidden sm:inline-block bg-green text-ink font-display font-semibold text-sm px-5 py-2.5 rounded-full">Start Speaking Today</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero-bg relative min-h-screen flex items-center pt-24 pb-16">
+  <div class="max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-2 gap-12 items-center">
+    <div class="reveal show">
+      <p class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-yellow bg-yellow/10 border border-yellow/30 px-3 py-1.5 rounded-full mb-6">
+        <i class="fa-solid fa-map-pin"></i> Made for foreigners in Brazil
+      </p>
+      <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight">
+        Speak Brazilian Portuguese with <span class="grad-text">Confidence</span> in Just 30 Days
+      </h1>
+      <p class="mt-3 text-lg text-white/70 font-medium">— Even if you're starting from zero.</p>
+      <p class="mt-6 text-base sm:text-lg text-white/70 max-w-xl leading-relaxed">
+        A practical online course designed for tourists, expats, digital nomads and foreigners who are traveling to Brazil or planning to move there. Learn real Brazilian Portuguese through everyday conversations.
+      </p>
+
+      <div class="mt-9 flex flex-col sm:flex-row gap-4">
+        <a href="#pricing" class="btn-cta text-center bg-green text-ink font-display font-bold text-base px-8 py-4 rounded-full shadow-glow">
+          Start Speaking Today <i class="fa-solid fa-arrow-right ml-1"></i>
+        </a>
+      </div>
+
+      <div class="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 max-w-md">
+        <div class="flex items-center gap-2 text-sm text-white/80"><i class="fa-solid fa-circle-check text-green"></i> Lifetime Access</div>
+        <div class="flex items-center gap-2 text-sm text-white/80"><i class="fa-solid fa-circle-check text-green"></i> Beginner Friendly</div>
+        <div class="flex items-center gap-2 text-sm text-white/80"><i class="fa-solid fa-circle-check text-green"></i> Learn at Your Own Pace</div>
+        <div class="flex items-center gap-2 text-sm text-white/80"><i class="fa-solid fa-circle-check text-green"></i> Instant Access</div>
+      </div>
+    </div>
+
+    <div class="reveal show relative hidden lg:block">
+      <div class="glass rounded-3xl p-6 shadow-soft float-slow relative overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80" alt="Happy foreigners talking with Brazilian locals in Rio de Janeiro" class="rounded-2xl w-full h-80 object-cover">
+        <div class="mt-5 glass rounded-2xl p-4 flex items-start gap-3">
+          <span class="w-9 h-9 rounded-full bg-blue/20 flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-language text-blue"></i></span>
+          <div>
+            <p id="typewriter" class="font-display text-sm sm:text-base font-semibold min-h-[1.5rem]"></p>
+            <p class="text-xs text-white/50 mt-1">Real phrases, real Brazil.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- PROBLEM -->
+<section class="relative py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Why Most Foreigners <span class="text-white/50">Struggle</span> in Brazil</h2>
+      <p class="mt-3 text-white/60">Without real Portuguese, even simple moments become frustrating.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center mb-4"><i class="fa-solid fa-utensils text-red-400"></i></div>
+        <p class="text-sm text-white/80 font-medium">Can't order food</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center mb-4"><i class="fa-solid fa-map-location-dot text-red-400"></i></div>
+        <p class="text-sm text-white/80 font-medium">Can't ask for directions</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center mb-4"><i class="fa-solid fa-people-arrows text-red-400"></i></div>
+        <p class="text-sm text-white/80 font-medium">Can't make Brazilian friends</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center mb-4"><i class="fa-solid fa-mobile-screen text-red-400"></i></div>
+        <p class="text-sm text-white/80 font-medium">Constantly using Google Translate</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center mb-4"><i class="fa-solid fa-door-closed text-red-400"></i></div>
+        <p class="text-sm text-white/80 font-medium">Missing opportunities</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="relative py-24 px-6 bg-panel">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Imagine Speaking <span class="grad-text">Naturally</span>…</h2>
+      <p class="mt-3 text-white/60">This is what your day in Brazil looks like after the course.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="reveal glass card-hover rounded-2xl p-6 border-t-2 border-t-green">
+        <div class="w-10 h-10 rounded-xl bg-green/10 flex items-center justify-center mb-4"><i class="fa-solid fa-utensils text-green"></i></div>
+        <p class="text-sm text-white/85 font-medium">Order food</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6 border-t-2 border-t-green">
+        <div class="w-10 h-10 rounded-xl bg-green/10 flex items-center justify-center mb-4"><i class="fa-solid fa-comments text-green"></i></div>
+        <p class="text-sm text-white/85 font-medium">Talk to locals</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6 border-t-2 border-t-green">
+        <div class="w-10 h-10 rounded-xl bg-green/10 flex items-center justify-center mb-4"><i class="fa-solid fa-plane text-green"></i></div>
+        <p class="text-sm text-white/85 font-medium">Travel confidently</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6 border-t-2 border-t-green">
+        <div class="w-10 h-10 rounded-xl bg-green/10 flex items-center justify-center mb-4"><i class="fa-solid fa-hands-holding-circle text-green"></i></div>
+        <p class="text-sm text-white/85 font-medium">Understand Brazilian culture</p>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-6 border-t-2 border-t-green">
+        <div class="w-10 h-10 rounded-xl bg-green/10 flex items-center justify-center mb-4"><i class="fa-solid fa-calendar-check text-green"></i></div>
+        <p class="text-sm text-white/85 font-medium">Speak every day</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSE INCLUDES -->
+<section class="relative py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">What's Inside the Course</h2>
+      <p class="mt-3 text-white/60">Everything you need to go from silence to real conversations.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-list-ol text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">30 Step-by-Step Lessons</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-microphone text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">Native Pronunciation</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-comments text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">Real Conversations</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-suitcase-rolling text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">Travel Vocabulary</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-message text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">Daily Expressions</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-file-pdf text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">PDF Material</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-headphones text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">Audio Lessons</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6"><i class="fa-solid fa-infinity text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">Lifetime Updates</p></div>
+      <div class="reveal glass card-hover rounded-2xl p-6 sm:col-span-2 lg:col-span-1"><i class="fa-solid fa-certificate text-blue text-xl mb-4"></i><p class="font-display font-semibold text-sm">Certificate</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="relative py-24 px-6 bg-panel">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <p class="text-yellow text-xs font-bold tracking-widest uppercase mb-3">Free with your enrollment</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Exclusive Bonuses</h2>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="reveal glass card-hover rounded-3xl p-8 relative overflow-hidden">
+        <span class="absolute top-4 right-4 text-xs font-bold text-yellow bg-yellow/10 px-2 py-1 rounded-full">Bonus #1</span>
+        <div class="w-12 h-12 rounded-xl bg-yellow/10 flex items-center justify-center mb-6"><i class="fa-solid fa-fire text-yellow text-lg"></i></div>
+        <h3 class="font-display font-bold text-lg mb-2">Brazilian Slang Guide</h3>
+        <p class="text-sm text-white/60">Sound like a local with everyday expressions Brazilians actually use.</p>
+      </div>
+      <div class="reveal glass card-hover rounded-3xl p-8 relative overflow-hidden">
+        <span class="absolute top-4 right-4 text-xs font-bold text-yellow bg-yellow/10 px-2 py-1 rounded-full">Bonus #2</span>
+        <div class="w-12 h-12 rounded-xl bg-yellow/10 flex items-center justify-center mb-6"><i class="fa-solid fa-book-open text-yellow text-lg"></i></div>
+        <h3 class="font-display font-bold text-lg mb-2">500 Essential Words</h3>
+        <p class="text-sm text-white/60">The core vocabulary that covers most everyday situations in Brazil.</p>
+      </div>
+      <div class="reveal glass card-hover rounded-3xl p-8 relative overflow-hidden">
+        <span class="absolute top-4 right-4 text-xs font-bold text-yellow bg-yellow/10 px-2 py-1 rounded-full">Bonus #3</span>
+        <div class="w-12 h-12 rounded-xl bg-yellow/10 flex items-center justify-center mb-6"><i class="fa-solid fa-plane-departure text-yellow text-lg"></i></div>
+        <h3 class="font-display font-bold text-lg mb-2">Travel Portuguese Cheat Sheet</h3>
+        <p class="text-sm text-white/60">A printable quick-reference for airports, hotels and restaurants.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="relative py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Loved by Foreigners in Brazil</h2>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="reveal glass card-hover rounded-2xl p-7">
+        <div class="text-yellow text-sm mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-white/85 text-sm leading-relaxed mb-6">"This course completely changed my experience in Brazil."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-blue/20 flex items-center justify-center text-xs font-bold">JM</div>
+          <div>
+            <p class="text-sm font-semibold">Jake M.</p>
+            <p class="text-xs text-white/50">Digital nomad, Florianópolis</p>
+          </div>
+        </div>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-7">
+        <div class="text-yellow text-sm mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-white/85 text-sm leading-relaxed mb-6">"I started speaking Portuguese in only a few weeks."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-green/20 flex items-center justify-center text-xs font-bold">SL</div>
+          <div>
+            <p class="text-sm font-semibold">Sara L.</p>
+            <p class="text-xs text-white/50">Expat, Rio de Janeiro</p>
+          </div>
+        </div>
+      </div>
+      <div class="reveal glass card-hover rounded-2xl p-7">
+        <div class="text-yellow text-sm mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="text-white/85 text-sm leading-relaxed mb-6">"Better than language apps."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-yellow/20 flex items-center justify-center text-xs font-bold">TK</div>
+          <div>
+            <p class="text-sm font-semibold">Tom K.</p>
+            <p class="text-xs text-white/50">Tourist, São Paulo</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="relative py-24 px-6 bg-panel">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Choose Your Access</h2>
+      <p class="mt-3 text-white/60">Lifetime access. No subscriptions. No hidden fees.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <!-- Basic - sold out -->
+      <div class="reveal rounded-3xl p-8 bg-[#171717] border border-white/10 opacity-70">
+        <p class="font-display font-bold text-lg text-white/60">Basic Plan</p>
+        <div class="mt-4 flex items-baseline gap-2">
+          <span class="text-4xl font-display font-extrabold text-white/40 line-through">$4</span>
+          <span class="text-xs font-bold text-white/40 bg-white/5 px-2 py-1 rounded-full uppercase tracking-wide">Sold Out</span>
+        </div>
+        <button disabled class="mt-8 w-full py-4 rounded-full bg-white/10 text-white/40 font-display font-semibold cursor-not-allowed">Sold Out</button>
+        <p class="mt-4 text-xs text-white/40 text-center">This promotional batch has ended.</p>
+      </div>
+
+      <!-- Premium -->
+      <div class="reveal relative rounded-3xl p-9 glass border-2 border-green shadow-glow md:scale-110">
+        <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-green text-ink text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wide flex items-center gap-1">
+          <i class="fa-solid fa-star"></i> Most Popular
+        </span>
+        <p class="font-display font-bold text-lg mt-2">Premium Plan</p>
+        <div class="mt-4 flex items-baseline gap-2">
+          <span class="text-5xl font-display font-extrabold">$7</span>
+          <span class="text-sm text-white/50">one-time</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm">
+          <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green"></i> Lifetime Access</li>
+          <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green"></i> All 30 Lessons</li>
+          <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green"></i> All 3 Bonuses</li>
+          <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green"></i> Future Updates</li>
+          <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green"></i> Certificate</li>
+          <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green"></i> Support</li>
+        </ul>
+        <a href="https://pay.hotmart.com/P106717781E" class="btn-cta mt-8 block text-center w-full py-4 rounded-full bg-green text-ink font-display font-bold shadow-glow">GET INSTANT ACCESS</a>
+        <p class="mt-4 text-xs text-white/40 text-center flex items-center justify-center gap-2"><i class="fa-solid fa-award text-yellow"></i> Best Value</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="relative py-20 px-6">
+  <div class="max-w-3xl mx-auto reveal">
+    <div class="glass rounded-3xl p-10 text-center">
+      <div class="w-16 h-16 rounded-2xl bg-blue/10 flex items-center justify-center mx-auto mb-6"><i class="fa-solid fa-shield-halved text-blue text-2xl"></i></div>
+      <h3 class="font-display text-2xl font-bold">7-Day Money Back Guarantee</h3>
+      <p class="mt-3 text-white/60 text-sm max-w-lg mx-auto">Try the course risk-free. If it's not for you, get a full refund within 7 days — no questions asked.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="relative py-24 px-6 bg-panel">
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-12 reveal">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">Frequently Asked Questions</h2>
+    </div>
+    <div class="space-y-4">
+      <div class="reveal glass rounded-2xl overflow-hidden faq-item">
+        <button class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between">
+          <span class="font-display font-semibold text-sm sm:text-base">Do I need previous experience?</span>
+          <i class="fa-solid fa-chevron-down text-white/40 transition-transform"></i>
+        </button>
+        <div class="faq-content px-6 pb-5 text-sm text-white/60 hidden">No. The course is built for absolute beginners and guides you step by step.</div>
+      </div>
+      <div class="reveal glass rounded-2xl overflow-hidden faq-item">
+        <button class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between">
+          <span class="font-display font-semibold text-sm sm:text-base">Can I study on my phone?</span>
+          <i class="fa-solid fa-chevron-down text-white/40 transition-transform"></i>
+        </button>
+        <div class="faq-content px-6 pb-5 text-sm text-white/60 hidden">Yes. All lessons, audio and PDFs are fully accessible on mobile, tablet or desktop.</div>
+      </div>
+      <div class="reveal glass rounded-2xl overflow-hidden faq-item">
+        <button class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between">
+          <span class="font-display font-semibold text-sm sm:text-base">Is it Brazilian Portuguese?</span>
+          <i class="fa-solid fa-chevron-down text-white/40 transition-transform"></i>
+        </button>
+        <div class="faq-content px-6 pb-5 text-sm text-white/60 hidden">Yes. Every lesson is taught in authentic Brazilian Portuguese, exactly how it's spoken across Brazil.</div>
+      </div>
+      <div class="reveal glass rounded-2xl overflow-hidden faq-item">
+        <button class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between">
+          <span class="font-display font-semibold text-sm sm:text-base">How long do I have access?</span>
+          <i class="fa-solid fa-chevron-down text-white/40 transition-transform"></i>
+        </button>
+        <div class="faq-content px-6 pb-5 text-sm text-white/60 hidden">Lifetime. Enroll once and keep access forever, including all future updates.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="relative py-28 px-6 hero-bg">
+  <div class="max-w-3xl mx-auto text-center reveal">
+    <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight">Brazil is <span class="grad-text">Waiting</span> for You.</h2>
+    <a href="#pricing" class="btn-cta inline-block mt-9 bg-green text-ink font-display font-bold text-base sm:text-lg px-10 py-5 rounded-full shadow-glow">
+      START SPEAKING PORTUGUESE TODAY
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="relative py-14 px-6 border-t border-white/10">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+    <div class="flex items-center gap-2">
+      <span class="w-7 h-7 rounded-lg bg-green flex items-center justify-center"><i class="fa-solid fa-comments text-ink text-xs"></i></span>
+      <span class="font-display font-bold text-sm">Fala Brasil</span>
+    </div>
+    <div class="flex flex-wrap justify-center gap-6 text-xs text-white/50">
+      <a href="#" class="hover:text-white transition">Privacy Policy</a>
+      <a href="#" class="hover:text-white transition">Terms</a>
+      <a href="#" class="hover:text-white transition">Support</a>
+      <a href="mailto:hello@falabrasil.course" class="hover:text-white transition">hello@falabrasil.course</a>
+    </div>
+    <div class="flex items-center gap-4 text-white/50">
+      <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" class="hover:text-white transition"><i class="fa-brands fa-tiktok"></i></a>
+      <a href="#" class="hover:text-white transition"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+  </div>
+  <p class="text-center text-xs text-white/30 mt-8">© 2026 Fala Brasil. All rights reserved.</p>
+</footer>
+
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('i');
+      const isOpen = !content.classList.contains('hidden');
+      document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+      document.querySelectorAll('.faq-btn i').forEach(i => i.classList.remove('rotate-180'));
+      if (!isOpen) { content.classList.remove('hidden'); icon.classList.add('rotate-180'); }
+    });
+  });
+
+  // Typewriter effect
+  const phrases = ["Onde fica o banheiro?", "Quanto custa isso?", "Muito prazer!", "Eu adoro o Brasil!"];
+  const el = document.getElementById('typewriter');
+  let pi = 0, ci = 0, deleting = false;
+  function type() {
+    const current = phrases[pi];
+    if (!deleting) {
+      ci++;
+      el.textContent = current.slice(0, ci);
+      if (ci === current.length) { deleting = true; setTimeout(type, 1400); return; }
+    } else {
+      ci--;
+      el.textContent = current.slice(0, ci);
+      if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
+    }
+    setTimeout(type, deleting ? 40 : 70);
+  }
+  type();
+</script>
+</body>
+</html>
